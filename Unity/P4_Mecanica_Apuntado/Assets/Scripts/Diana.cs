@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Diana : MonoBehaviour
 {
-    [HideInInspector] public GameManager gameManager;
+    public GameManager gameManager;
     bool alcanzada = false;
 
     void OnCollisionEnter(Collision collision)

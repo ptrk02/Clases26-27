@@ -1,0 +1,81 @@
+Libros recomendados para los diferentes módulos.
+
+1. Programación y motores de videojuegos
+Muy recomendable
+Game Programming Patterns (Robert Nystrom)
+
+Gratuito en línea.
+Explica patrones fundamentales usados en videojuegos.
+Excelente para alumnos procedentes de DAM, DAW o ASIR.
+Muy útil para arquitectura de proyectos en Unity o Unreal.
+Complementario
+The Art of Game Design (Jesse Schell)
+
+No es un libro de programación.
+Ayuda a entender la lógica de diseño detrás de los videojuegos.
+Muy útil para Game Design Document y mecánicas.
+
+2. Diseño gráfico 2D y 3D
+Recomendación principal
+Digital Modeling (William Vaughan)
+
+Muy adecuado para iniciación al modelado 3D.
+Explica flujo de trabajo profesional.
+Compatible con Blender, Maya o similares.
+Alternativa orientada a Blender
+Blender for Dummies
+
+Bastante accesible para alumnado de FP.
+Útil si el centro trabaja principalmente con Blender.
+
+3. Programación en red e inteligencia artificial
+Aquí es donde menos bibliografía "FP-friendly" existe.
+
+IA para videojuegos
+Artificial Intelligence for Games (Ian Millington)
+
+Es probablemente la referencia clásica.
+
+Máquinas de estados.
+Árboles de comportamiento.
+Pathfinding.
+NPCs.
+Toma de decisiones.
+Desarrollo multijugador
+Multiplayer Game Programming (Josh Glazer y Sanjay Madhav)
+
+Muy bueno para:
+
+Arquitecturas cliente-servidor.
+Sincronización.
+Latencia.
+Predicción.
+
+4. Realidad virtual y aumentada
+Mejor opción general
+Learning Virtual Reality (Tony Parisi)
+
+Introducción muy práctica.
+Conceptos de inmersión.
+Interacción.
+Diseño de experiencias VR.
+Para Unity
+Unity Virtual Reality Projects
+
+Muy orientado a proyectos reales.
+Adecuado para alumnado avanzado.
+
+5. Gestión, publicación y producción
+Imprescindible
+The Game Production Handbook (Heather Maxwell Chandler)
+
+Probablemente el libro más útil para este módulo.
+
+Trabaja:
+
+Producción.
+Gestión de equipos.
+Control de versiones.
+Publicación.
+Marketing.
+Ciclo de vida del videojuego

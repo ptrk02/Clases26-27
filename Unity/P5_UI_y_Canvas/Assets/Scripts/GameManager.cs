@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
@@ -10,12 +11,19 @@ public class GameManager : MonoBehaviour
     public GameObject prefabDiana;
     public Transform[] posicionesDianas = new Transform[5];
 
+    // Texto de la UI donde se muestra el contador.
+    public TMP_Text textoContador;
+
+    // Veces que se ha instanciado una diana. Se puede leer desde otros scripts.
+    public int DianasGeneradas { get; private set; }
+
     Vector3 posicionInicial;
 
     void Start()
     {
         // Guardamos la posicion inicial de la cruceta.
         posicionInicial = cruceta.position;
+        ActualizarContador();
         GenerarDiana();
     }
 
@@ -48,5 +56,14 @@ public class GameManager : MonoBehaviour
 
         GameObject diana = Instantiate(prefabDiana, posicion.position, posicion.rotation);
         diana.GetComponent<Diana>().gameManager = this;
+
+        // Sumamos una diana y refrescamos la UI.
+        DianasGeneradas++;
+        ActualizarContador();
+    }
+
+    void ActualizarContador()
+    {
+        textoContador.text = "Dianas: " + DianasGeneradas;
     }
 }

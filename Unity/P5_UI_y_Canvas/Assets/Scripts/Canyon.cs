@@ -13,19 +13,20 @@ public class Canyon : MonoBehaviour
         transform.LookAt(cruceta);
     }
 
-    public void Disparar()
+    // Tiempo pulsado = variable pasada de scripts donde se pulsa
+    public void Disparar(float tiempoPulsado)
     {
+        float potencia = tiempoPulsado * 100f;
+
         transform.LookAt(cruceta);
 
-        // Calculamos la direccion desde la salida hasta la cruceta.
         Vector3 direccion = (cruceta.position - salidaBala.position).normalized;
         GameObject bala = Instantiate(prefabBala, salidaBala.position, Quaternion.LookRotation(direccion));
 
+        // Añadimos velocidades a la bala
         Rigidbody rb = bala.GetComponent<Rigidbody>();
-        rb.useGravity = false;
-        rb.AddForce(direccion * velocidadBala, ForceMode.VelocityChange);
+        rb.AddForce(direccion * velocidadBala * potencia / 100f, ForceMode.VelocityChange);
 
-        // Borramos la bala si no alcanza ninguna diana.
-        Destroy(bala, 10f);
+        Destroy(bala, 3f);
     }
 }

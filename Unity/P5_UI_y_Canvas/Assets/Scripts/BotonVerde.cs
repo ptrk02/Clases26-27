@@ -3,10 +3,20 @@ using UnityEngine;
 public class BotonVerde : MonoBehaviour
 {
     public Canyon canyon;
+    public ContadorClicks contador;
+    public SliderPotencia barra;
+    float inicio;
 
     void OnMouseDown()
     {
-        // Disparamos al pulsar el boton verde.
-        canyon.Disparar();
+        inicio = Time.time;
+        barra.Empezar();
+    }
+
+    void OnMouseUp()
+    {
+        barra.Parar();
+        canyon.Disparar(Time.time - inicio);
+        contador.SumarPulsacion();
     }
 }

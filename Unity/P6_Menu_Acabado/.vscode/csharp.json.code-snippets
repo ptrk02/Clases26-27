@@ -1,0 +1,29 @@
+{
+	"WASD": {
+		"prefix": "wa",
+		"body": [
+			"public Transform cruceta;",
+    		"public float velocidad = 5f;",
+    		"public float limiteX = 5f;",
+    		"public float limiteY = 3f;",
+			"",
+			"Vector3 posicion = cruceta.position;",
+			"float posicionX = posicion.x;",
+			"float posicionY = posicion.y;",
+			"float posicionZ = posicionInicial.z;",
+			"",
+			"// Movemos la cruceta con WASD.",
+			"if (Input.GetKey(KeyCode.A)) posicionX -= velocidad * Time.deltaTime;",
+			"if (Input.GetKey(KeyCode.D)) posicionX += velocidad * Time.deltaTime;",
+			"if (Input.GetKey(KeyCode.W)) posicionY += velocidad * Time.deltaTime;",
+			"if (Input.GetKey(KeyCode.S)) posicionY -= velocidad * Time.deltaTime;",
+			"",
+			"// Limitamos el movimiento en X e Y.",
+			"posicionX = Mathf.Clamp(posicionX, posicionInicial.x - limiteX, posicionInicial.x + limiteX);",
+			"posicionY = Mathf.Clamp(posicionY, posicionInicial.y - limiteY, posicionInicial.y + limiteY);",
+			"",
+			"Vector3 nuevaPosicion = new Vector3(posicionX, posicionY, posicionZ);",
+			"cruceta.position = nuevaPosicion;$0"
+		],
+		"description": "Movimiento WASD"},
+}
